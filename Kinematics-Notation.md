@@ -1,5 +1,3 @@
-# Introduction
-
 Throughout this codebase, we use the kinematics notation by J. Farrell as presented in his book Aided Navigation[1].
 
 # Reference frame names and symbols
