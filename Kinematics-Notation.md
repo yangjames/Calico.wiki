@@ -45,4 +45,4 @@ Vectors can be rotated into different frames. Vectors can only be added together
 $$\mathbf{v}^w_{ws} = \mathbf{v}^w_{wr} + \mathbf{R}^w_r\mathbf{v}^r_{rs} = \mathbf{v}^w_{wr} + \mathbf{v}^w_{rs}$$
 
 # Citations
-[1]: J. A. Farrell, Aided Navigation Systems: GPS and High Rate Sensors, New York, NY, McGraw-Hill, 552 pages, 2008.
+[1] J. A. Farrell, Aided Navigation Systems: GPS and High Rate Sensors, New York, NY, McGraw-Hill, 552 pages, 2008.
