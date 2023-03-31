@@ -1,8 +1,8 @@
 # Reference frame names and symbols
-* **S**ensor frame ($s$)
-* Sensor **r**ig frame ($r$)
-* **W**orld frame ($w$)
-* Rigid **b**ody frame ($b$)
+* (**S**)ensor frame ($s$)
+* Sensor (**r**)ig frame ($r$)
+* (**W**)orld frame ($w$)
+* Rigid (**b**)ody frame ($b$)
 
 The world frame is an inertial frame which serves as the common frame for all sensors, sensor rigs, and rigid bodies. By default, we consider its z-axis aligned with gravity such that gravity is a negative quantity in the z-direction.
 
@@ -30,6 +30,19 @@ In code, we denote a rotation's variable name as its respective form followed by
 * $\mathbf{q}^w_r$ = `q_world_sensorrig`
 * $\mathbf{R}^s_b$ = `R_sensor_rigidbody`
 * $\boldsymbol{\Phi}^b_s$ = `phi_rigidbody_sensor`
+
+# Vectors
+Vectors have a superscript and two subscripts. The superscript defines the frame in which the vector is represented, or resolved. The first subscript indicates the origin of the vector, and the second subscript indicates the endpoint of the vector. Examples:
+* The vector $\mathbf{v}^w_{wr}$ indicates the vector pointing FROM the world origin TO the sensor rig origin RESOLVED in the world frame.
+* The vector $\mathbf{v}^w_{rs}$ indicates the vector pointing FROM the sensor rig origin TO the sensor origin RESOLVED in the world frame.
+
+Negating a vector switches the directionality of the vector, and thus swaps the subscripts.
+$$-\mathbf{v}^w_{wr}=\mathbf{v}^w_{rw}$$
+
+## Vector composition
+Vectors can be rotated into different frames. Vectors can only be added together when the preceding vector's SECOND superscript matches the subsequent vector's FIRST subscript.
+
+$$\mathbf{v}^w_{ws} = \mathbf{v}^w_{wr} + \mathbf{R}^w_r\mathbf{v}^r_{rs} = \mathbf{v}^w_{wr} + \mathbf{v}^w_{rs}$$
 
 # Citations
 [1]: J. A. Farrell, Aided Navigation Systems: GPS and High Rate Sensors, New York, NY, McGraw-Hill, 552 pages, 2008.
