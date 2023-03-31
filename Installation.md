@@ -44,6 +44,7 @@ sudo cmake --install build
 - [Gtest](https://github.com/google/googletest)
 - [CMake 3.0](https://cmake.org/)
 - [yaml-cpp](https://github.com/jbeder/yaml-cpp)
+- [Python](https://www.python.org/)
 
 ## Indirect dependencies
 - [LAPACK](https://netlib.org/lapack/)
