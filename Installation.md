@@ -42,7 +42,7 @@ sudo cmake --install build
 - [Pybind11](https://pybind11.readthedocs.io/en/stable/)
 - [OpenCV](https://opencv.org/)
 - [Gtest](https://github.com/google/googletest)
-- [CMake 3.0](https://cmake.org/)
+- [CMake 3.5](https://cmake.org/)
 - [yaml-cpp](https://github.com/jbeder/yaml-cpp)
 - [Python](https://www.python.org/)
 
