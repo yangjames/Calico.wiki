@@ -2,7 +2,7 @@
 * Sensor frame ($s$)
 * Sensor rig frame ($r$)
 * World frame ($w$)
-* Rigid body frame ($m$)
+* Rigid body frame ($b$)
 
 The world frame is an inertial frame which serves as the common frame for all sensors, sensor rigs, and rigid bodies. By default, we consider its z-axis aligned with gravity such that gravity is a negative quantity in the z-direction.
 
@@ -28,8 +28,8 @@ $$\left(\mathbf{R}^w_r\right)^T=\mathbf{R}^r_w$$
 
 In code, we denote a rotation's variable name as its respective form followed by an underscore, full superscript frame name, a second underscore, and the full subscript frame name. Example:
 * $\mathbf{q}^w_r$ = `q_world_sensorrig`
-* $\mathbf{R}^s_m$ = `R_sensor_rigidbody`
-* $\boldsymbol{\Phi}^m_s$ = `phi_rigidbody_sensor`
+* $\mathbf{R}^s_b$ = `R_sensor_rigidbody`
+* $\boldsymbol{\Phi}^b_s$ = `phi_rigidbody_sensor`
 
 # Citations
 [1]: J. A. Farrell, Aided Navigation Systems: GPS and High Rate Sensors, New York, NY, McGraw-Hill, 552 pages, 2008.
