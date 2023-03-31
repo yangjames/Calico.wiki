@@ -44,9 +44,10 @@ summary = optimizer.Optimize()
 print(summary.FullReport())
 
 # Remove some outliers.
+kOutlierThreshold = 25
 ids_to_remove_left = list()
 for measurement, residual in camera_left.GetMeasurementResidualPairs():
-  if ...some criteria...:
+  if np.linalg.norm(residual) > kOutlierThreshold:
     ids_to_remove_left.append(measurement.id)
 camera_left.MarkOutliersById(ids_to_remove_left)
 
