@@ -46,3 +46,4 @@ $$\mathbf{p}_i = \mathbf{P}\left(\mathbf{t}^s_{sx_i}\right)$$
 
 where $\mathbf{P}$ is some arbitrary projection function. For example, in the case of the 5-parameter OpenCV model, $\mathbf{P}$ is defined as follows:
 
+$$\mathbf{P}\left(\mathbf{t}^s_{sx_i}\right) = \left[\begin{array}{cc}f_x & s \\ 0 & f_y \end{array}\right]\mathbf{p}_d + \left[\begin{array}{c}c_x\\c_y\end{array}\right]$$
