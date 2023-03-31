@@ -1,8 +1,8 @@
 # Reference frame names and symbols
-* (**S**)ensor frame ($s$)
-* Sensor (**r**)ig frame ($r$)
-* (**W**)orld frame ($w$)
-* Rigid (**b**)ody frame ($b$)
+* **S**ensor frame ($s$)
+* Sensor **R**ig frame ($r$)
+* **W**orld frame ($w$)
+* Rigid **B**ody frame ($b$)
 
 The world frame is an inertial frame which serves as the common frame for all sensors, sensor rigs, and rigid bodies. By default, we consider its z-axis aligned with gravity such that gravity is a negative quantity in the z-direction.
 
