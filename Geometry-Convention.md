@@ -3,6 +3,8 @@
 
 # Introduction
 
+Before reading further, be sure to familiarize yourself with our [Kinematics Notation](https://github.com/yangjames/Calico/wiki/Kinematics-Notation).
+
 The Calico library makes abstractions in the context of an ego-motion estimation problem with the following elements:
 1. A `Sensor` with intrinsic and extrinsic properties.
     1. Intrinsics: camera projection model parameters, IMU gain and bias, etc
