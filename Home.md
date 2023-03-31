@@ -15,7 +15,7 @@ Some features of Calico include:
 
 
 # Example
-Here's what a sample workflow for calibrating a stereo-camera plus IMU system might look something like the following:
+Here's what a sample workflow for calibrating a stereo-camera plus IMU system might resemble:
 ```python
 from calico import Camera, Accelerometer, Gyroscope
 from calico import Trajectory, WorldModel
