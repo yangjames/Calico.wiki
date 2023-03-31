@@ -13,5 +13,36 @@ The Calico library makes abstractions in the context of an ego-motion estimation
 3. A `WorldModel` consisting of exteroceptive features such as:
     1. `Landmark`'s - individual points such as arbitrary corner features in a scene
     2. `RigidBody`'s - Clusters of points rigidly attached to a common frame. For example, the corner locations on a visual fiducial, or learned features on a semantically parsed object, like cars, stop signs, etc.
+    3. An inertial reference frame plus gravity.
 
 Sensor outputs are constructed by kinematically chaining the rigid bodies and landmarks through the sensor rig motion up through sensor extrinsics. This gives us sensor models as a function of sensor rig motion and rigid body/landmark poses.
+
+# Kinematic Chain
+
+For each of the models below, we define the following:
+
+- Pose of a rigid body w.r.t the world frame.
+    - $\mathbf{R}^w_{b}$ = World-from-rigid body rotation.
+    - $\mathbf{t}^w_{wb}$ = Location of rigid body w.r.t world origin resolved in world frame.
+- Points defined on the rigid body
+    - $\mathbf{t}^{b}_{bx_i}$ = the i'th point on a rigid body w.r.t. the rigid body origin resolved in the rigid body frame.
+- Pose of the sensor rig w.r.t the world frame.
+    - $\mathbf{R}^w_r$ = World-from-sensor rig rotation.
+    - $\mathbf{t}^w_{wr}$ = Location of sensor rig w.r.t world origin resolved in world frame.
+- Sensor extrinsics
+    - $\mathbf{R}^r_s$ = Sensor rig-from-sensor rotation.
+    - $\mathbf{t}^r_{rs}$ = Location of sensor w.r.t. sensor rig origin resolved in sensor rig frame.
+
+## Camera
+Camera measurements are projections of `RigidBody` features through the kinematic chain and the camera intrinsics model.
+
+The location of the i'th point on a rigidbody relative to the camera resolved in the camera frame is defined as follows:
+
+$$\mathbf{t}^s_{sx_i} = {\mathbf{R}^r_s}^T\left({\mathbf{R}^w_r}^T\left(\mathbf{R}^w_b\mathbf{t}^b_{bx} + \mathbf{t}^w_{wb} - \mathbf{t}^w_{wr}\right) - \mathbf{t}^r_{rs}\right)$$
+
+The camera projection model is thus
+
+$$\mathbf{p}_i = \mathbf{P}\left(\mathbf{t}^s_{sx_i}\right)$$
+
+where $\mathbf{P}$ is some arbitrary projection function. For example, in the case of the 5-parameter OpenCV model, $\mathbf{P}$ is defined as follows:
+
