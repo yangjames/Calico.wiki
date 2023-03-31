@@ -32,3 +32,15 @@ cmake -S . -B build -DCMAKE_CXX_STANDARD=17 -DCMAKE_POSITION_INDEPENDENT_CODE=ON
 cmake --build build
 sudo cmake --install build
 ```
+
+# Install Calico
+
+```
+cd ~
+git clone https://github.com/yangjames/Calico.git
+cd ~/Calico
+cmake -S . -B build
+cmake --build build
+ctest --test-dir build
+sudo cmake --install-dir build
+```
