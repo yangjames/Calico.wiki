@@ -38,12 +38,32 @@ Camera measurements are projections of `RigidBody` features through the kinemati
 
 The location of the i'th point on a rigidbody relative to the camera resolved in the camera frame is defined as follows:
 
-$$\mathbf{t}^s_{sx_i} = {\mathbf{R}^r_s}^T\left({\mathbf{R}^w_r}^T\left(\mathbf{R}^w_b\mathbf{t}^b_{bx} + \mathbf{t}^w_{wb} - \mathbf{t}^w_{wr}\right) - \mathbf{t}^r_{rs}\right)$$
+```math
+\mathbf{t}^s_{sx_i} = \left[\begin{array}{c}t_x\\t_y\\t_z\end{array}\right] = {\mathbf{R}^r_s}^T\left({\mathbf{R}^w_r}^T\left(\mathbf{R}^w_b\mathbf{t}^b_{bx} + \mathbf{t}^w_{wb} - \mathbf{t}^w_{wr}\right) - \mathbf{t}^r_{rs}\right) 
+```
 
 The camera projection model is thus
 
 $$\mathbf{p}_i = \mathbf{P}\left(\mathbf{t}^s_{sx_i}\right)$$
 
-where $\mathbf{P}$ is some arbitrary projection function. For example, in the case of the 5-parameter OpenCV model, $\mathbf{P}$ is defined as follows:
+where $\mathbf{P}$ is some arbitrary projection function.
 
-$$\mathbf{P}\left(\mathbf{t}^s_{sx_i}\right) = \left[\begin{array}{cc}f_x & s \\ 0 & f_y \end{array}\right]\mathbf{p}_d + \left[\begin{array}{c}c_x\\c_y\end{array}\right]$$
+For example, in the case of the 5-parameter OpenCV model, $\mathbf{P}$ is defined as follows:
+
+Let the pinhole parameters be $f_x, f_y, s, c_x, c_y$, and the distortion parameters be $k_1, k_2, k_3, k_4$. Then we have
+
+```math
+\mathbf{P}\left(\mathbf{t}^s_{sx_i}\right) = \left[\begin{matrix}f_x & s \\ 0 & f_y \end{matrix}\right]\mathbf{p}_d + \left[\begin{array}{c}c_x\\c_y\end{array}\right]
+```
+```math
+\mathbf{p}_d = s\mathbf{p}_m + \left(2\mathbf{p}_m\mathbf{p}_m^T + r^2\mathbf{I}\right)\left[\begin{array}{c}p_2\\p_1\end{array}\right]
+```
+```math
+s = 1 + k_1r^2 + k_2r^4 + k_3r^6
+```
+```math
+r^2 = \mathbf{p}_m^T\mathbf{p}_m
+```
+```math
+\mathbf{p}_m = \left[\begin{array}{c}t_x / t_z\\ t_y / t_z\end{array}\right]
+```
