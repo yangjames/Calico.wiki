@@ -15,7 +15,7 @@ Some features of Calico include:
 
 
 # Example
-Here's what a sample workflow for calibrating a stereo-camera plus IMU system might resemble:
+The main goal of this library is to make building and rebuilding optimization problems fast and easy. Here's what a sample workflow for calibrating a stereo-camera plus IMU system might resemble with just a handful of lines of python:
 ```python
 from calico import Camera, Accelerometer, Gyroscope
 from calico import Trajectory, WorldModel
