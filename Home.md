@@ -7,11 +7,12 @@
 Calico is a lightweight visual-inertial calibration library designed for rapid problem construction, debugging, and tool creation. Unlike other codebases that strictly contain standalone calibration tools made with specific hardware setups in mind, Calico is a flexible library with which you can build and change your **own tools** based on your hardware needs and limitations. As long as you follow our [geoemtry convention](https://github.com/yangjames/Calico/wiki/Geometry-Convention), there is **no need** to change the formulation of the underlying optimization for most applications.
 
 Some features of Calico include:
-1. Sensor intrinsics, extrinsics, and latency estimation.
-2. Addition of an arbitrary number of rigidly attached sensors.
-3. Measurement outlier tagging and exclusion.
-4. Robustifier kernels on a per-sensor basis.
-5. Addition of custom sensor intrinsics models.
+
+- Sensor intrinsics, extrinsics, and latency estimation.
+- Addition of an arbitrary number of rigidly attached sensors.
+- Measurement outlier tagging and exclusion.
+- Robustifier kernels on a per-sensor basis.
+- Addition of custom sensor intrinsics models.
 
 
 # Example
