@@ -49,4 +49,14 @@ $$\mathbf{p}_i = \mathbf{P}\left(\mathbf{t}^s_{sx_i}\right)$$
 where $\mathbf{P}$ is some arbitrary projection function. See [Sensor Models](https://github.com/yangjames/Calico/wiki/Sensor-Models) for more information on the types of projection functions available.
 
 ## Gyroscope
+A gyroscope senses the angular rate of the sensor frame relative to an inertial frame.
 
+The angular rate of the sensor rig resolved in the world frame is given by
+
+$$\left[\boldsymbol{\omega}^r_{wr}\right]_\times = -\mathbf{\dot{R}}^r_w\mathbf{R}^w_r$$
+
+Thus, the gyroscope experiences the angular rate:
+
+$$\boldsymbol{\omega}^w_{ws} = {\mathbf{R}^r_s}^T\boldsymbol{\omega}^r_{wr}$$
+
+The motion 
