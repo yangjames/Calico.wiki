@@ -8,6 +8,7 @@ Calico is a lightweight visual-inertial calibration library designed for rapid p
 
 Some features of Calico include:
 
+- Flexible auto-differentiable cost functors.
 - Sensor intrinsics, extrinsics, and latency estimation.
 - Addition of an arbitrary number of rigidly attached sensors.
 - Measurement outlier tagging and exclusion.
