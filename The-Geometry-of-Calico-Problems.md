@@ -15,7 +15,7 @@ The Calico library makes abstractions in the context of an ego-motion estimation
     2. `RigidBody`'s - Clusters of points rigidly attached to a common frame. For example, the corner locations on a visual fiducial, or learned features on a semantically parsed object, like cars, stop signs, etc.
     3. An inertial reference frame plus gravity.
 
-**Sensor outputs are constructed by kinematically chaining the rigid bodies and landmarks through the sensor rig motion up through sensor extrinsics. This gives us sensor models as a function of sensor rig motion and rigid body/landmark poses.**
+Sensor outputs are constructed by kinematically chaining the rigid bodies and landmarks through the sensor rig motion up through sensor extrinsics. **This gives us sensor models as a function of sensor rig motion and rigid body/landmark poses, allowing us to construct optimization problems.**
 
 # Kinematic Chain
 
