@@ -14,8 +14,6 @@ Calico features:
 - Per-sensor robustifier kernels.
 - Ability to create custom sensor models.
 
-Calico makes building and rebuilding optimization problems fast and easy.
-
 # Getting Started
 1. Head to the [Installation page](https://github.com/yangjames/Calico/wiki/Installation) to install the library.
 2. Check out some example calibration workflows on our [Demos page](https://github.com/yangjames/Calico/wiki/Demos). Once you feel comfortable with the library, you can start building tools yourself.
@@ -23,7 +21,7 @@ Calico makes building and rebuilding optimization problems fast and easy.
 <details>
   <summary>What does Calico code look like?</summary>
   
-Here's what an application for calibrating a stereo-camera plus IMU system might resemble:
+Calico makes building and rebuilding optimization problems fast and easy. Here's what an application for calibrating a stereo-camera plus IMU system might resemble:
 ```python
 from calico import Camera, Accelerometer, Gyroscope
 from calico import Trajectory, WorldModel
