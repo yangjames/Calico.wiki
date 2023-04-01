@@ -18,7 +18,7 @@ Some features of Calico include:
 # Getting Started
 The main goal of this library is to make building and rebuilding optimization problems fast and easy. To get started, head to the [Installation page](https://github.com/yangjames/Calico/wiki/Installation) to install the library. Next, check out some example calibration workflows on our [Demos page](https://github.com/yangjames/Calico/wiki/Demos). Once you feel comfortable with the library, you can start building tools yourself.
 
-To get a taste for how this library works, here's what a sample workflow for calibrating a stereo-camera plus IMU system might resemble:
+To get a taste for how this library works, here's what an application for calibrating a stereo-camera plus IMU system might resemble:
 ```python
 from calico import Camera, Accelerometer, Gyroscope
 from calico import Trajectory, WorldModel
