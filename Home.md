@@ -14,8 +14,11 @@ Calico features:
 - Per-sensor robustifier kernels.
 - Ability to create custom sensor models.
 
+Calico makes building and rebuilding optimization problems fast and easy.
+
 # Getting Started
-The main goal of this library is to make building and rebuilding optimization problems fast and easy. To get started, head to the [Installation page](https://github.com/yangjames/Calico/wiki/Installation) to install the library. Next, check out some example calibration workflows on our [Demos page](https://github.com/yangjames/Calico/wiki/Demos). Once you feel comfortable with the library, you can start building tools yourself.
+1. Head to the [Installation page](https://github.com/yangjames/Calico/wiki/Installation) to install the library.
+2. Check out some example calibration workflows on our [Demos page](https://github.com/yangjames/Calico/wiki/Demos). Once you feel comfortable with the library, you can start building tools yourself.
 
 <details>
   <summary>What does Calico code look like?</summary>
