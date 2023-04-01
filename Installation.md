@@ -48,4 +48,4 @@ By default, this will install the following:
 - header files under `/usr/local/include/calico`
 - c++ library files under `/usr/local/lib/calico`
 - CMake import rules under `/usr/local/lib/cmake/calico`
-- Python bindings/utils library under `/usr/lib/python<major version>/dist-packages/calico/`
+- Python bindings/utils library under `/usr/lib/pythonX/dist-packages/calico/`
