@@ -16,7 +16,9 @@ Calico features:
 
 # Getting Started
 1. Head to the [Installation page](https://github.com/yangjames/Calico/wiki/Installation) to install the library.
-2. Check out some example calibration workflows on our [Demos page](https://github.com/yangjames/Calico/wiki/Demos). Once you feel comfortable with the library, you can start building tools yourself.
+2. Check out some example calibration workflows on our [Demos page](https://github.com/yangjames/Calico/wiki/Demos).
+3. Review the [API](https://yangjames.github.io/Calico/doc/html/index.html).
+4. Once you feel comfortable with the library, you can start building tools yourself.
 
 <details>
   <summary>What does Calico code look like?</summary>
