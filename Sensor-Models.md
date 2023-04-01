@@ -1,6 +1,6 @@
 # Camera
 
-## 5-parameter OpenCv Distortion Model
+## 5-parameter OpenCv Model
 
 The 5-parameter OpenCV Model has the following parameters
 ```math
