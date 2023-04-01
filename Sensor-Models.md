@@ -3,8 +3,9 @@
 ## OpenCv 5-parameter Brown-Conrady model
 Let the pinhole parameters be $f_x, f_y, s, c_x, c_y$, and the distortion parameters be $k_1, k_2, k_3, k_4$.
 
-Let $\mathbf{t}^s_{sx_i} = \left[\begin{array}{c}t_x\\t_y\\t_z)\end{array}\right]$
-
+```math
+\mathbf{t}^s_{sx_i} = \left[\begin{array}{c}t_x\\t_y\\t_z)\end{array}\right]
+```
 ```math
 \mathbf{P}\left(\mathbf{t}^s_{sx_i}\right) = \left[\begin{matrix}f_x & s \\ 0 & f_y \end{matrix}\right]\mathbf{p}_d + \left[\begin{array}{c}c_x\\c_y\end{array}\right]
 ```
