@@ -21,3 +21,7 @@ r^2 = \mathbf{p}_m^T\mathbf{p}_m
 ```math
 \mathbf{p}_m = \left[\begin{array}{c}t_x / t_z\\ t_y / t_z\end{array}\right]
 ```
+
+# Gyroscope
+
+# Accelerometer
