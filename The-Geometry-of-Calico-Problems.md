@@ -59,4 +59,10 @@ Thus, the gyroscope experiences the angular rate:
 
 $$\boldsymbol{\omega}^w_{ws} = {\mathbf{R}^r_s}^T\boldsymbol{\omega}^r_{wr}$$
 
-The motion 
+The motion transduces a signal in the gyroscope. The transduction typically results in a scaling and bias of the signal. The gyroscope output is thus:
+
+$$\mathbf{f} = \mathbf{F}\left(\boldsymbol{\omega}^s_{ws}\right)$$
+
+where $\mathbf{F}$ is some transduction model. See [Sensor Models](https://github.com/yangjames/Calico/wiki/Sensor-Models) for more information on the types of gyroscope models available.
+
+## Accelerometer
