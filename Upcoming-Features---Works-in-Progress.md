@@ -1,0 +1,20 @@
+# Features
+## All sensors
+- [ ] Sensor configuration files for easy initialization/configuration
+## Camera
+- [ ] Double-Sphere camera model
+- [ ] Unified camera model
+- [ ] Extended unified camera model
+- [ ] FOV camera model
+- [ ] OpenCv 8-parameter rad-tan distortion camera model
+## Gyroscope
+- [ ] Vector-Nav intrinsics model
+- [ ] Outlier rejection
+## Accelerometer
+- [ ] Vector-Nav intrinsics model
+- [ ] Outlier rejection
+
+# Demos
+- [ ] IMU-camera calibration
+- [ ] Multi-camera multi-fiducial calibration
+- [ ] Structure from motion
