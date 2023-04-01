@@ -17,7 +17,10 @@ Calico features:
 # Getting Started
 The main goal of this library is to make building and rebuilding optimization problems fast and easy. To get started, head to the [Installation page](https://github.com/yangjames/Calico/wiki/Installation) to install the library. Next, check out some example calibration workflows on our [Demos page](https://github.com/yangjames/Calico/wiki/Demos). Once you feel comfortable with the library, you can start building tools yourself.
 
-To get a taste for how this library works, here's what an application for calibrating a stereo-camera plus IMU system might resemble:
+<details>
+  <summary>What does Calico code look like?</summary>
+  
+Here's what an application for calibrating a stereo-camera plus IMU system might resemble:
 ```python
 from calico import Camera, Accelerometer, Gyroscope
 from calico import Trajectory, WorldModel
@@ -76,10 +79,11 @@ optimizer.AddSensor(accel)
 optimizer.AddSensor(gyro)
 summary = optimizer.Optimize(options)
 ```
+</details>
 
-# Business inquiries
+# Business Inquiries
 
-If you are a business in need of calibration services or software integration, send us an [email](mailto:calico.github+businessinquiries@gmail.com?subject=[Services]%20Request%20for%20Calibration%20Services).
+If you are a business in need of calibration services or software integration, please contact calico.github+businessinquiries@gmail.com.
 
 # Misc
 
@@ -87,4 +91,4 @@ Keep up to date with [upcoming features and projects](https://github.com/yangjam
 
 Found a bug? Please help by creating an issue!
 
-Want to contribute? Feel free to put in a pull request, or send an [email](mailto:calico.github@gmail.com?subject=I%20want%20to%20contribute).
+Want to contribute? Feel free to put in a pull request, or send an email to calico.github@gmail.com.
