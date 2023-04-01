@@ -4,7 +4,7 @@
 
 The 5-parameter OpenCV Model has the following parameters
 ```math
-\boldsymbol{\beta}=\left[\begin{matrix}f&,&c_x&,&c_y&,&k_1&,&k_2&,&p_1&,&p_2&,&k_3\end{matrix}\right]
+\left[\begin{matrix}f&,&c_x&,&c_y&,&k_1&,&k_2&,&p_1&,&p_2&,&k_3\end{matrix}\right]
 ```
 $f$ = focal length, $c_x, c_y$ = image center
 
