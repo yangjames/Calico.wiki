@@ -76,3 +76,15 @@ optimizer.AddSensor(accel)
 optimizer.AddSensor(gyro)
 summary = optimizer.Optimize(options)
 ```
+
+# Business inquiries
+
+If you are a business in need of calibration services or software integration, send us an [email](mailto:calico.github+businessinquiries@gmail.com?subject=[Services]%20Request%20for%20Calibration%20Services).
+
+# Misc
+
+Keep up to date with [upcoming features and projects](https://github.com/yangjames/Calico/wiki/Upcoming-Features--and-Works-in-Progress).
+
+Found a bug? Please help by creating an issue!
+
+Want to contribute? Feel free to put in a pull request, or send an [email](mailto:calico.github@gmail.com?subject=I%20want%20to%20contribute).
