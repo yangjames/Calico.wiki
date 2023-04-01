@@ -44,3 +44,8 @@ cmake --build build
 ctest --test-dir build
 sudo cmake --install-dir build
 ```
+By default, this will install the following:
+- header files under `/usr/local/include/calico`
+- c++ library files under `/usr/local/lib/calico`
+- CMake import rules under `/usr/local/lib/cmake/calico`
+- Python bindings/utils library under `/usr/lib/python<major>/dist-packages/calico/`
