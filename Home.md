@@ -15,7 +15,7 @@ Some features of Calico include:
 - Addition of custom sensor intrinsics models.
 
 
-# Example
+# Getting Started
 The main goal of this library is to make building and rebuilding optimization problems fast and easy. To get started, check out some example calibration workflows on our [Demos page](https://github.com/yangjames/Calico/wiki/Demos).
 
 Here's what a sample workflow for calibrating a stereo-camera plus IMU system might resemble:
