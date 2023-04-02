@@ -2,7 +2,7 @@
 ## All sensors
 - [ ] Sensor configuration files for easy initialization/configuration
 ## Camera
-- [ ] Double-Sphere camera model
+- [x] Double-Sphere camera model
 - [ ] Unified camera model
 - [ ] Extended unified camera model
 - [ ] FOV camera model
@@ -18,3 +18,7 @@
 - [ ] IMU-camera calibration
 - [ ] Multi-camera multi-fiducial calibration
 - [ ] Structure from motion
+
+# Experimental work
+- [ ] Lidar calibration
+- [ ] Radar calibration
