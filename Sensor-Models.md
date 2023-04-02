@@ -180,6 +180,9 @@ $s$ = scale
 ```
 
 ## VectorNav
+
+[Equation source](https://www.vectornav.com/resources/inertial-navigation-primer/specifications--and--error-budgets/specs-imucal)
+
 [Link to API](https://yangjames.github.io/Calico/doc/html/classcalico_1_1sensors_1_1GyroscopeVectorNavModel.html)
 
 ```math
@@ -249,6 +252,9 @@ $s$ = scale
 ```
 
 ## VectorNav
+
+[Equation source](https://www.vectornav.com/resources/inertial-navigation-primer/specifications--and--error-budgets/specs-imucal)
+
 [Link to API](https://yangjames.github.io/Calico/doc/html/classcalico_1_1sensors_1_1AccelerometerVectorNavModel.html)
 
 ```math
