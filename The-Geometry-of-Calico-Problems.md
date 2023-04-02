@@ -76,13 +76,20 @@ The second time derivative of the sensor's position is
 \mathbf{\ddot{t}}^w_{ws} = \mathbf{\ddot{t}}^w_{wr} + \mathbf{R}^w_r\left({\left[\boldsymbol{\omega}^r_{wr}\right]_\times}^2+ \left[\boldsymbol{\dot{\omega}}^r_{wr}\right]_\times\right)\mathbf{t}^r_{rs}
 ```
 
-Resolved in the sensor's reference frame, we get
+When we including gravity $\mathbf{g}^w$, the specific force observed by the accelerometer is
 ```math
-\mathbf{\ddot{t}}^s_{ws} = {\mathbf{R}^r_s}^T\left(\mathbf{\ddot{t}}^w_{wr} + \mathbf{R}^w_r\left({\left[\boldsymbol{\omega}^r_{wr}\right]_\times}^2+ \left[\boldsymbol{\dot{\omega}}^r_{wr}\right]_\times\right)\mathbf{t}^r_{rs}\right)
+\mathbf{p}^w_{ws} = \left(\mathbf{\ddot{t}}^w_{wr} - \mathbf{g}^w\right) + 
+    \mathbf{R}^w_r\left({\left[\boldsymbol{\omega}^r_{wr}\right]_\times}^2+ 
+    \left[\boldsymbol{\dot{\omega}}^r_{wr}\right]_\times\right)\mathbf{t}^r_{rs}
 ```
 
-The motion transduces a signal in the accelerometer. The transduction typically results in a scaling and bias of the signal. The gyroscope output is thus:
+Resolved in the sensor's reference frame, we get
+```math
+\mathbf{p}^s_{ws} = {\mathbf{R}^r_s}^T\left({\mathbf{R}^w_r}^T\left(\mathbf{\ddot{t}}^w_{wr} - \mathbf{g}^w\right) + \left({\left[\boldsymbol{\omega}^r_{wr}\right]_\times}^2+ \left[\boldsymbol{\dot{\omega}}^r_{wr}\right]_\times\right)\mathbf{t}^r_{rs}\right)
+```
 
-$$\mathbf{f} = \mathbf{F}\left(\mathbf{\ddot{t}}^s_{ws}\right)$$
+The motion transduces a signal in the accelerometer. The transduction typically results in a scaling and bias of the signal. The accelerometer output is thus:
+
+$$\mathbf{f} = \mathbf{F}\left(\mathbf{p}^s_{ws}\right)$$
 
 where $\mathbf{F}$ is some transduction model. See [Sensor Models](https://github.com/yangjames/Calico/wiki/Sensor-Models) for more information on the types of accelerometer models available.
