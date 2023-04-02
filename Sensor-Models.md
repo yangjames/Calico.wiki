@@ -2,7 +2,7 @@
 - [Camera](https://github.com/yangjames/Calico/wiki/Sensor-Models#camera)
     - [5-parameter OpenCV](https://github.com/yangjames/Calico/wiki/Sensor-Models#5-parameter-opencv-model)
     - [Kannala-Brandt](https://github.com/yangjames/Calico/wiki/Sensor-Models#kannala-brandt-model)
-    - [Double-Sphere](https://github.com/yangjames/Calico/wiki/Sensor-Models#double-sphere)
+    - [Double-Sphere](https://github.com/yangjames/Calico/wiki/Sensor-Models#double-sphere-model)
 - [Gyroscope](https://github.com/yangjames/Calico/wiki/Sensor-Models#gyroscope)
     - [Isotropic scale](https://github.com/yangjames/Calico/wiki/Sensor-Models#isotropic-scale)
     - [Isotropic scale and bias](https://github.com/yangjames/Calico/wiki/Sensor-Models#isotropic-scale-and-bias)
