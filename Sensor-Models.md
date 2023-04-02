@@ -1,7 +1,7 @@
 # Quick links
-- [Camera]()
-- [Gyroscope]()
-- [Accelerometer]()
+- [Camera](https://github.com/yangjames/Calico/wiki/Sensor-Models#camera)
+- [Gyroscope](https://github.com/yangjames/Calico/wiki/Sensor-Models#gyroscope)
+- [Accelerometer](https://github.com/yangjames/Calico/wiki/Sensor-Models#accelerometer)
 
 # Camera
 
