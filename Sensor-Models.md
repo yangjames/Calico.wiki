@@ -1,3 +1,8 @@
+# Quick links
+- [Camera]()
+- [Gyroscope]()
+- [Accelerometer]()
+
 # Camera
 
 Cameras project a point in space resolved in the camera frame into the image space as a pixel with a set of parameters:
@@ -81,7 +86,37 @@ $k_1, k_2, k_3, k_4$ = Radial distortion parameters
 ```
 ```math
  \mathbf{p}_m = \left[\begin{matrix}t_x / t_z\\t_y/t_z\end{matrix}\right]
-```                                                                                                                                                                                         
+```
+
+## Double Sphere Model
+[Link to API](https://yangjames.github.io/Calico/doc/html/classcalico_1_1sensors_1_1DoubleSphereModel.html)
+
+```math
+\boldsymbol{\beta} = \left[\begin{matrix}f&,&c_x&,&c_y&,&k_1&,&k_2&,&k_3&,&k_4\end{matrix}\right]
+```
+$f$ = focal length
+
+$c_x, c_y$ = image center
+
+$\xi, \alpha$ = distortion parameters
+
+```math
+\mathbf{P}\left(\mathbf{t}^s_{sx_i}, \boldsymbol{\beta}\right) = \left[\begin{matrix}f&0\\0&f\end{matrix}\right]\mathbf{p}_d +
+  \left[\begin{matrix}c_x\\c_y\end{matrix}\right]
+```
+```math
+\mathbf{p}_d = \left(\alpha d +
+          \left(1-\alpha\right)
+          \left(\xi r+t_z\right)\right)^{-1}
+          \left[\begin{matrix}t_x\\t_y\end{matrix}\right]\\
+```
+```math
+d = \sqrt{r^2\left(1 + \xi^2\right) + 2\xi r t_z}
+```
+```math
+r^2 = {\mathbf{t}^s_{sx}}^T\mathbf{t}^s_{sx}
+```
+
 # Gyroscope
 
 Gyroscopes transduce angular velocity motion to a 3-D measurement vector:
