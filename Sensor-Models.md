@@ -4,6 +4,7 @@
     - [Kannala-Brandt](https://github.com/yangjames/Calico/wiki/Sensor-Models#kannala-brandt-model)
     - [Double-Sphere](https://github.com/yangjames/Calico/wiki/Sensor-Models#double-sphere)
 - [Gyroscope](https://github.com/yangjames/Calico/wiki/Sensor-Models#gyroscope)
+    - [Isotropic scale](https://github.com/yangjames/Calico/wiki/Sensor-Models#isotropic-scale)
 - [Accelerometer](https://github.com/yangjames/Calico/wiki/Sensor-Models#accelerometer)
 
 # Camera
