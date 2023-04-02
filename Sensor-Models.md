@@ -8,6 +8,9 @@
     - [Isotropic scale and bias](https://github.com/yangjames/Calico/wiki/Sensor-Models#isotropic-scale-and-bias)
     - [VectorNav](https://github.com/yangjames/Calico/wiki/Sensor-Models#vectornav)
 - [Accelerometer](https://github.com/yangjames/Calico/wiki/Sensor-Models#accelerometer)
+    - [Isotropic scale](https://github.com/yangjames/Calico/wiki/Sensor-Models#isotropic-scale-1)
+    - [Isotropic scale and bias](https://github.com/yangjames/Calico/wiki/Sensor-Models#isotropic-scale-and-bias-1)
+    - [VectorNav](https://github.com/yangjames/Calico/wiki/Sensor-Models#vectornav-1)
 
 # Camera
 
