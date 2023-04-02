@@ -17,6 +17,8 @@ $\mathbf{P}$ is the projection function.
 \mathbf{t}^s_{sx} = \left[\begin{matrix}t_x\\t_y\\t_z\end{matrix}\right]
 ```
 
+For the derivation of $\mathbf{t}^s_{sx}$, see [here](https://github.com/yangjames/Calico/wiki/The-Geometry-of-Calico-Problems#camera).
+
 ## 5-parameter OpenCv Model
 [Link to API](https://yangjames.github.io/Calico/doc/html/classcalico_1_1sensors_1_1OpenCv5Model.html)
 
@@ -96,6 +98,8 @@ $\mathbf{F}$ is the transduction function.
 \mathbf{f} = \mathbf{F}\left(\boldsymbol{\omega}^s_{ws}, \boldsymbol{\beta}\right)
 ```
 
+For the derivation of $\boldsymbol{\omega}^s_{ws}$, see [here](https://github.com/yangjames/Calico/wiki/The-Geometry-of-Calico-Problems#gyroscope).
+
 ## Isotropic Scale
 [Link to API](https://yangjames.github.io/Calico/doc/html/classcalico_1_1sensors_1_1GyroscopeScaleOnlyModel.html)
 
@@ -123,10 +127,7 @@ $s$ = scale
 # Accelerometer
 Accelerometers transduce the specific force at the sensor's location referenced to an inertial frame into a 3-D measurement vector:
 
-$\mathbf{\ddot{s}}^s_{ws}$ is the specific force observed by the accelerometer w.r.t. the world resolved in the accelerometer's frame.
-
-$\mathbf{\ddot{t}}^w_{wr}$ is the linear acceleration of the sensor rig w.r.t. the world resolved in the world frame. The accelerometer is assumed to be rigidly attached to the sensor rig.
-
+$\mathbf{p}^s_{ws}$ is the specific force observed by the accelerometer w.r.t. the world resolved in the accelerometer's frame.
 
 $\mathbf{f}$ is measurement vector produced by the gyroscope.
 
@@ -135,8 +136,10 @@ $\boldsymbol{\beta}$ is a vector of intrinsics parameters.
 $\mathbf{F}$ is the transduction function.
 
 ```math
-\mathbf{f} = \mathbf{F}\left(\boldsymbol{\omega}^s_{ws}, \boldsymbol{\beta}\right)
+\mathbf{f} = \mathbf{F}\left(\mathbf{p}^s_{ws}, \boldsymbol{\beta}\right)
 ```
+
+For the derivation of $\mathbf{p}^s_{ws}$, see [here](https://github.com/yangjames/Calico/wiki/The-Geometry-of-Calico-Problems#accelerometer).
 
 ## Isotropic Scale
 [Link to API](https://yangjames.github.io/Calico/doc/html/classcalico_1_1sensors_1_1GyroscopeScaleOnlyModel.html)
@@ -147,7 +150,7 @@ $\mathbf{F}$ is the transduction function.
 $s$ = scale
 
 ```math
-\mathbf{F}\left(\boldsymbol{\omega}^s_{ws}, \boldsymbol{\beta}\right) = s\boldsymbol{\omega}^s_{ws} 
+\mathbf{F}\left(\mathbf{p}^s_{ws}, \boldsymbol{\beta}\right) = s\mathbf{p}^s_{ws} 
 ```
 
 ## Isotropic Scale and Bias
@@ -159,5 +162,5 @@ $s$ = scale
 $s$ = scale
 
 ```math
-\mathbf{F}\left(\boldsymbol{\omega}^s_{ws}, \boldsymbol{\beta}\right) = s\boldsymbol{\omega}^s_{ws} + \left[\begin{matrix}b_x\\b_y\\b_z\end{matrix}\right]
+\mathbf{F}\left(\mathbf{p}^s_{ws}, \boldsymbol{\beta}\right) = s\mathbf{p}^s_{ws} + \left[\begin{matrix}b_x\\b_y\\b_z\end{matrix}\right]
 ```
