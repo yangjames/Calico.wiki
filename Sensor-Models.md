@@ -98,6 +98,8 @@ $k_1, k_2, k_3, k_4$ = Radial distortion parameters
 ```
 
 ## Double Sphere Model
+
+[Original paper](https://arxiv.org/pdf/1807.08957.pdf)
 [Link to API](https://yangjames.github.io/Calico/doc/html/classcalico_1_1sensors_1_1DoubleSphereModel.html)
 
 ```math
