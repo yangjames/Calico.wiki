@@ -18,6 +18,7 @@ $\mathbf{P}$ is the projection function.
 ```
 
 ## 5-parameter OpenCv Model
+[Link to API](https://yangjames.github.io/Calico/doc/html/classcalico_1_1sensors_1_1OpenCv5Model.html)
 
 ```math
 \boldsymbol{\beta} = \left[\begin{matrix}f&,&c_x&,&c_y&,&k_1&,&k_2&,&p_1&,&p_2&,&k_3\end{matrix}\right]
@@ -49,6 +50,8 @@ r^2 = \mathbf{p}_m^T\mathbf{p}_m
 ```
 
 ## Kannala-Brandt Model
+[Link to API](https://yangjames.github.io/Calico/doc/html/classcalico_1_1sensors_1_1KannalaBrandtModel.html)
+
 ```math
 \boldsymbol{\beta} = \left[\begin{matrix}f&,&c_x&,&c_y&,&k_1&,&k_2&,&k_3&,&k_4\end{matrix}\right]
 ```
