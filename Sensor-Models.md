@@ -34,6 +34,11 @@ $\mathbf{P}$ is the projection function.
 For the derivation of $\mathbf{t}^s_{sx}$, see [here](https://github.com/yangjames/Calico/wiki/The-Geometry-of-Calico-Problems#camera).
 
 ## 5-parameter OpenCv Model
+
+[Original paper (Brown)](http://close-range.com/docs/Decentering_Distortion_of_Lenses_Brown_1966_may_444-462.pdf)
+
+[Original paper (Conrady)](https://watermark.silverchair.com/mnras79-0384.pdf?token=AQECAHi208BE49Ooan9kkhW_Ercy7Dm3ZL_9Cf3qfKAc485ysgAAAsowggLGBgkqhkiG9w0BBwagggK3MIICswIBADCCAqwGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMRAv6CC4BtTKsdgA_AgEQgIICfS9QiUqY6e7S16lLongokzxluTXQavgH0XxtrCNPkSQCneQDfgvSVEJIJq_-VhtGtw9LjPMUATVUImDi25bbvJFSu26hVDgPhB0QX5eX_dZ1oOBBwI-w7-B0NvpLWYI1ydC6xqC591ZZsXIHeM9UfP7NtvzztmQ9K3gOMSgU6N3Vythq4cXdduCqJAEfCQnMNdSPBZtNLG86Ekr8eKbm8Nws6sYs42dUC-eDA9XfBpsUSI2UZHPJPQi3V1UDGH128Oj4dJlzuJDtS33qPJfFyR9FoeBqHaQF1oE9X5rUFYNJUstYuk1nduxtAHDMjbqHjFwowKE6I7wSsd9ZypYZso2L1jnRbw_78czIBbFnCFIS15cCoT4A3EIoz4wJDvA8ZUqEoHaMGC3g0NKIokGJPk44LpiwtOgdYT9B7J5d7sXkMwa_1p2AFH0369VLuyyNaO77kZzJAJeLuL0q30ewZomUlUUpxNbzmYlpEWpnYg6Ue6-OTFv2GQiWkror6nTvQ5urpSsjEZhy0_PVxg0bBx7gsfTlpZC5ngd8hCpLtGjduEyZ6Zu1es6wGCQo1mw7AgzKPghEHZSB9jOqeQgLSVYfoTZ4uiD0Q3I0mLseYBWCBBHfaNeJLgs2b_g4LcuP8RCWOs-IiRHfr07_RyulcLxyHOBgauFWxLva5os9RD1QPVEiP8k9rrEJhuux0Fu7bMEcH6nHov-k2ZoEoi9dqT-b-dXzKEnfdkUgE1A4-BuXRnjnGEJj2hBHM4CekYWrZXvSkfGYZBfZGKay6XE40Hf78-A49vD1RKgchVBjg4mM0UolMBsE_ueT8906JwEhV-wzKcGLIAuyruhj9qs)
+
 [Link to API](https://yangjames.github.io/Calico/doc/html/classcalico_1_1sensors_1_1OpenCv5Model.html)
 
 ```math
@@ -66,6 +71,9 @@ r^2 = \mathbf{p}_m^T\mathbf{p}_m
 ```
 
 ## Kannala-Brandt Model
+
+[Orignal paper](http://michel.thoby.free.fr/Blur_Panorama/Nikkor10-5mm_or_Sigma8mm/Patents_and_descriptive_documents/Kannala_Brandt_ICPR2004.pdf)
+
 [Link to API](https://yangjames.github.io/Calico/doc/html/classcalico_1_1sensors_1_1KannalaBrandtModel.html)
 
 ```math
@@ -100,6 +108,7 @@ $k_1, k_2, k_3, k_4$ = Radial distortion parameters
 ## Double Sphere Model
 
 [Original paper](https://arxiv.org/pdf/1807.08957.pdf)
+
 [Link to API](https://yangjames.github.io/Calico/doc/html/classcalico_1_1sensors_1_1DoubleSphereModel.html)
 
 ```math
