@@ -82,4 +82,42 @@ $k_1, k_2, k_3, k_4$ = Radial distortion parameters
 ```                                                                                                                                                                                         
 # Gyroscope
 
+Gyroscopes transduce angular velocity motion to a 3-D measurement vector:
+
+$\boldsymbol{\omega}^s_{ws}$ is the gyroscope's angular velocity w.r.t. the world resolved in the gyroscope frame.
+
+$\mathbf{f}$ is measurement vector produced by the gyroscope.
+
+$\boldsymbol{\beta}$ is a vector of intrinsics parameters.
+
+$\mathbf{F}$ is the transduction function.
+
+```math
+\mathbf{f} = \mathbf{F}\left(\boldsymbol{\omega}^s_{ws}, \boldsymbol{\beta}\right)
+```
+
+## Isotropic Scale
+[Link to API](https://yangjames.github.io/Calico/doc/html/classcalico_1_1sensors_1_1GyroscopeScaleOnlyModel.html)
+
+```math
+\boldsymbol{\beta} = \left[\begin{matrix}s\end{matrix}\right]
+```
+$s$ = scale
+
+```math
+\mathbf{F}\left(\boldsymbol{\omega}^s_{ws}, \boldsymbol{\beta}\right) = s\boldsymbol{\omega}^s_{ws} 
+```
+
+## Isotropic Scale and Bias
+[Link to API](https://yangjames.github.io/Calico/doc/html/classcalico_1_1sensors_1_1GyroscopeScaleAndBiasModel.html)
+
+```math
+\boldsymbol{\beta} = \left[\begin{matrix}s&,&b_x&,&b_y&,&b_z\end{matrix}\right]
+```
+$s$ = scale
+
+```math
+\mathbf{F}\left(\boldsymbol{\omega}^s_{ws}, \boldsymbol{\beta}\right) = s\boldsymbol{\omega}^s_{ws} + \left[\begin{matrix}b_x\\b_y\\b_z\end{matrix}\right]
+```
+
 # Accelerometer
