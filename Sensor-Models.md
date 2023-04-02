@@ -124,6 +124,34 @@ $s$ = scale
 \mathbf{F}\left(\boldsymbol{\omega}^s_{ws}, \boldsymbol{\beta}\right) = s\boldsymbol{\omega}^s_{ws} + \left[\begin{matrix}b_x\\b_y\\b_z\end{matrix}\right]
 ```
 
+## VectorNav
+[Link to API](https://yangjames.github.io/Calico/doc/html/classcalico_1_1sensors_1_1GyroscopeVectorNavModel.html)
+
+```math
+\boldsymbol{\beta} = \left[\begin{matrix}s_x&,&s_y&,&s_z&,&a_1&,&a_2&,&a_3&,&a_4&,&a_5&,&a_6&,&b_x&,&b_y&,&b_z\end{matrix}\right]
+```
+
+$s_x, s_y, s_z$ = scale
+
+$a_1, ..., a_6$ = misalignment
+
+$b_x, b_y, b_z$ = bias
+
+```math
+\mathbf{F}\left(\boldsymbol{\omega}^s_{ws}, \boldsymbol{\beta}\right) = 
+  \left[\begin{matrix}
+      s_x & 0 & 0\\
+      0 & s_y & 0\\
+      0 & 0 & s_z
+  \end{matrix}\right]
+  \left[\begin{matrix}
+      1 & a_1 & a_2\\
+      a_3 & 1 & a_4\\
+      a_5 & a_6 & 1
+  \end{matrix}\right]
+  \boldsymbol{\omega}^s_{ws} + \left[\begin{matrix}b_x\\b_y\\b_z\end{matrix}\right]
+```
+
 # Accelerometer
 Accelerometers transduce the specific force at the sensor's location referenced to an inertial frame into a 3-D measurement vector:
 
@@ -166,8 +194,29 @@ $s$ = scale
 ```
 
 ## VectorNav
-[Link to API](https://yangjames.github.io/Calico/doc/html/classcalico_1_1sensors_1_1GyroscopeScaleOnlyModel.html)
+[Link to API](https://yangjames.github.io/Calico/doc/html/classcalico_1_1sensors_1_1AccelerometerVectorNavModel.html)
 
 ```math
-\boldsymbol{\beta} = \left[\begin{matrix}s_x&s_y&s_z\end{matrix}\right]
+\boldsymbol{\beta} = \left[\begin{matrix}s_x&,&s_y&,&s_z&,&a_1&,&a_2&,&a_3&,&a_4&,&a_5&,&a_6&,&b_x&,&b_y&,&b_z\end{matrix}\right]
+```
+
+$s_x, s_y, s_z$ = scale
+
+$a_1, ..., a_6$ = misalignment
+
+$b_x, b_y, b_z$ = bias
+
+```math
+\mathbf{F}\left(\mathbf{p}^s_{ws}, \boldsymbol{\beta}\right) = 
+  \left[\begin{matrix}
+      s_x & 0 & 0\\
+      0 & s_y & 0\\
+      0 & 0 & s_z
+  \end{matrix}\right]
+  \left[\begin{matrix}
+      1 & a_1 & a_2\\
+      a_3 & 1 & a_4\\
+      a_5 & a_6 & 1
+  \end{matrix}\right]
+  \mathbf{p}^s_{ws} + \left[\begin{matrix}b_x\\b_y\\b_z\end{matrix}\right]
 ```
