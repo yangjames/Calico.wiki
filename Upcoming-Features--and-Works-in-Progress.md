@@ -8,10 +8,10 @@
 - [ ] FOV camera model
 - [ ] OpenCv 8-parameter rad-tan distortion camera model
 ## Gyroscope
-- [ ] Vector-Nav intrinsics model
+- [x] Vector-Nav intrinsics model
 - [ ] Outlier rejection
 ## Accelerometer
-- [ ] Vector-Nav intrinsics model
+- [x] Vector-Nav intrinsics model
 - [ ] Outlier rejection
 
 # Demos
