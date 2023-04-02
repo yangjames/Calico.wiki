@@ -164,3 +164,10 @@ $s$ = scale
 ```math
 \mathbf{F}\left(\mathbf{p}^s_{ws}, \boldsymbol{\beta}\right) = s\mathbf{p}^s_{ws} + \left[\begin{matrix}b_x\\b_y\\b_z\end{matrix}\right]
 ```
+
+## VectorNav
+[Link to API](https://yangjames.github.io/Calico/doc/html/classcalico_1_1sensors_1_1GyroscopeScaleOnlyModel.html)
+
+```math
+\boldsymbol{\beta} = \left[\begin{matrix}s_x&s_y&s_z\end{matrix}\right]
+```
