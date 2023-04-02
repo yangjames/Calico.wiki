@@ -5,6 +5,8 @@
     - [Double-Sphere](https://github.com/yangjames/Calico/wiki/Sensor-Models#double-sphere)
 - [Gyroscope](https://github.com/yangjames/Calico/wiki/Sensor-Models#gyroscope)
     - [Isotropic scale](https://github.com/yangjames/Calico/wiki/Sensor-Models#isotropic-scale)
+    - [Isotropic scale and bias](https://github.com/yangjames/Calico/wiki/Sensor-Models#isotropic-scale-and-bias)
+    - [VectorNav](https://github.com/yangjames/Calico/wiki/Sensor-Models#vectornav)
 - [Accelerometer](https://github.com/yangjames/Calico/wiki/Sensor-Models#accelerometer)
 
 # Camera
