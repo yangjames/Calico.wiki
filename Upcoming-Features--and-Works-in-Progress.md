@@ -1,4 +1,8 @@
 # Features
+## Trajectory
+- [ ] Trajectory configuration file for easy initialization/configuration
+## WorldModel
+- [ ] WorldModel configuration file for easy initialization/configuration
 ## All sensors
 - [ ] Sensor configuration files for easy initialization/configuration
 ## Camera
