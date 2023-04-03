@@ -5,7 +5,7 @@
 - [x] Double-Sphere camera model
 - [ ] Unified camera model
 - [ ] Extended unified camera model
-- [ ] FOV camera model
+- [x] FOV camera model
 - [ ] OpenCv 8-parameter rad-tan distortion camera model
 ## Gyroscope
 - [x] Vector-Nav intrinsics model
