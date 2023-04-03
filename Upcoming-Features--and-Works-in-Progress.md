@@ -1,10 +1,10 @@
 # Features
-## Trajectory
-- [ ] Trajectory configuration file for easy initialization/configuration
-## WorldModel
-- [ ] WorldModel configuration file for easy initialization/configuration
-## All sensors
-- [ ] Sensor configuration files for easy initialization/configuration
+## Protobuf support for configuration files
+- [ ] Trajectory class
+- [ ] WorldModel class
+- [ ] Camera class
+- [ ] Gyroscope class
+- [ ] Accelerometer class
 ## Camera
 - [x] Double-Sphere camera model
 - [ ] Unified camera model
