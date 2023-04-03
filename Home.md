@@ -14,6 +14,23 @@ Calico features:
 - Per-sensor robustifier kernels.
 - Ability to create custom sensor models.
 
+# Supported Sensors
+Calico currently supports
+- Cameras
+- Gyroscopes
+- Accelerometers
+
+At its core, Calico is a camera-centric library with support for many common camera models including:
+- OpenCV's 5-parameter rad-tan model
+- Kannala-Brandt model
+- Double Sphere model
+- Field of View model
+
+with plans to support 
+- Unified camera model
+- Extended unified camera model
+- OpenCv 8-parameter rad-tan model
+
 # Getting Started
 1. Head to the [Installation page](https://github.com/yangjames/Calico/wiki/Installation) to install the library.
 2. Check out some example calibration workflows on our [Demos page](https://github.com/yangjames/Calico/wiki/Demos).
