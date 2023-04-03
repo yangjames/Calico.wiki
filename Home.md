@@ -101,10 +101,6 @@ summary = optimizer.Optimize(options)
 ```
 </details>
 
-# Business Inquiries
-
-If you are a business in need of calibration services or software integration, please contact calico.github+businessinquiries@gmail.com.
-
 # Misc
 
 Keep up to date with [upcoming features and projects](https://github.com/yangjames/Calico/wiki/Upcoming-Features--and-Works-in-Progress).
@@ -112,3 +108,7 @@ Keep up to date with [upcoming features and projects](https://github.com/yangjam
 Found a bug? Please help by creating an issue!
 
 Want to contribute? Feel free to put in a pull request, or send an email to calico.github@gmail.com.
+
+# Business Inquiries
+
+If you are a business in need of calibration services or software integration, please contact calico.github+businessinquiries@gmail.com.
