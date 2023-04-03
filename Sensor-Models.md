@@ -3,6 +3,7 @@
     - [5-parameter OpenCV](https://github.com/yangjames/Calico/wiki/Sensor-Models#5-parameter-opencv-model)
     - [Kannala-Brandt](https://github.com/yangjames/Calico/wiki/Sensor-Models#kannala-brandt-model)
     - [Double-Sphere](https://github.com/yangjames/Calico/wiki/Sensor-Models#double-sphere-model)
+    - [Field of View](https://github.com/yangjames/Calico/wiki/Sensor-Models#field-of-view-model)
 - [Gyroscope](https://github.com/yangjames/Calico/wiki/Sensor-Models#gyroscope)
     - [Isotropic scale](https://github.com/yangjames/Calico/wiki/Sensor-Models#isotropic-scale)
     - [Isotropic scale and bias](https://github.com/yangjames/Calico/wiki/Sensor-Models#isotropic-scale-and-bias)
@@ -112,7 +113,7 @@ $k_1, k_2, k_3, k_4$ = Radial distortion parameters
 [Link to API](https://yangjames.github.io/Calico/doc/html/classcalico_1_1sensors_1_1DoubleSphereModel.html)
 
 ```math
-\boldsymbol{\beta} = \left[\begin{matrix}f&,&c_x&,&c_y&,&k_1&,&k_2&,&k_3&,&k_4\end{matrix}\right]
+\boldsymbol{\beta} = \left[\begin{matrix}f&,&c_x&,&c_y&,&\xi&,&\alpha\end{matrix}\right]
 ```
 $f$ = focal length
 
@@ -136,7 +137,37 @@ d = \sqrt{r^2\left(1 + \xi^2\right) + 2\xi r t_z}
 ```math
 r^2 = {\mathbf{t}^s_{sx}}^T\mathbf{t}^s_{sx}
 ```
+## Field of View Model
 
+[Original paper](https://hal.inria.fr/inria-00267247/document)
+
+[Link to API](https://yangjames.github.io/Calico/doc/html/classcalico_1_1sensors_1_1FieldOfViewModel.html)
+
+```math
+\boldsymbol{\beta} = \left[\begin{matrix}f&,&c_x&,&c_y&,&w\end{matrix}\right]
+```
+$f$ = focal length
+
+$c_x, c_y$ = image center
+
+$w$ = distortion parameter
+
+```math
+\mathbf{P}\left(\mathbf{t}^s_{sx_i}, \boldsymbol{\beta}\right) = \left[\begin{matrix}f&0\\0&f\end{matrix}\right]\mathbf{p}_d +
+  \left[\begin{matrix}c_x\\c_y\end{matrix}\right]
+```
+```math
+\mathbf{p}_d = \frac{r_d}{r_u}\mathbf{p}_m
+```
+```math
+r_d = \frac{\tan^{-1}\left(2r_u\tan(w/2)\right)}{w}
+```
+```math
+r_u = {\mathbf{p}_m}^T\mathbf{p}_m
+```
+```math
+\mathbf{p}_m = \left[\begin{matrix}t_x/t_z\\t_y/t_z\end{matrix}\right]
+```
 # Gyroscope
 
 Gyroscopes transduce angular velocity motion to a 3-D measurement vector:
