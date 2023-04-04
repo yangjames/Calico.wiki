@@ -66,7 +66,7 @@ $$\mathbf{f} = \mathbf{F}\left(\boldsymbol{\omega}^s_{ws}\right)$$
 where $\mathbf{F}$ is some transduction model. See [Sensor Models](https://github.com/yangjames/Calico/wiki/Sensor-Models) for more information on the types of gyroscope models available.
 
 ## Accelerometer
-An accelerometer senses the specific force at a point with respect to an inertial frame. It's location on a sensor rig is given by
+An accelerometer senses the specific force at a point with respect to an inertial frame. It's location on a sensor rig is
 
 $$\mathbf{t}^w_{ws} = \mathbf{t}^w_{wr} + \mathbf{R}^w_r\mathbf{t}^r_{rs}$$
 
