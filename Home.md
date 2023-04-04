@@ -15,10 +15,7 @@ Calico features:
 - Ability to create custom sensor models.
 
 # Supported Sensors
-Calico currently supports
-- Cameras
-- Gyroscopes
-- Accelerometers
+Calico currently supports cameras, gyroscopes, and accelerometers.
 
 At its core, Calico is a camera-centric library with support for many common camera models including:
 - OpenCV's 5-parameter rad-tan model
