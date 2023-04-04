@@ -9,7 +9,7 @@ The world frame is an inertial frame which serves as the common frame for all se
 # Rotations
 Throughout this repository, we use the kinematics notation by J. Farrell as presented in his book "Aided Navigation"[1].
 
-Rotations in this codebase are represented in three forms:
+Rotations in this repository are represented in three forms:
 - A 3x3 direction cosine matrix $\mathbf{R}$ (also known as a rotation matrix)
 - A 4-dimensional quaternion vector $\mathbf{q}$
 - A 3-dimensional encoded axis-angle vector $\boldsymbol{\Phi}$.
