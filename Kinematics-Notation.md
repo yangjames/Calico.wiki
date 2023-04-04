@@ -7,7 +7,7 @@
 The world frame is an inertial frame which serves as the common frame for all sensors, sensor rigs, and rigid bodies. By default, we consider its z-axis aligned with gravity such that gravity is a negative quantity in the z-direction.
 
 # Rotations
-Throughout this codebase, we use the kinematics notation by J. Farrell as presented in his book "Aided Navigation"[1].
+Throughout this repository, we use the kinematics notation by J. Farrell as presented in his book "Aided Navigation"[1].
 
 Rotations in this codebase are represented in three forms:
 - A 3x3 direction cosine matrix $\mathbf{R}$ (also known as a rotation matrix)
