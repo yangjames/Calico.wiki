@@ -14,7 +14,7 @@ Rotations in this repository are represented in three forms:
 - A 4-dimensional quaternion vector $\mathbf{q}$
 - A 3-dimensional encoded axis-angle vector $\boldsymbol{\Phi}$.
 
-All rotations have a superscript and a subscript where the superscript indicates the target frame and a subscript indicates the source frame.
+All rotations have a superscript and a subscript. The superscript indicates the target frame and a subscript indicates the source frame.
 
 $$\begin{array}{ccc}\mathbf{R}^w_r & \mathbf{q}^w_r & \boldsymbol{\Phi}^w_r\end{array}$$
 
