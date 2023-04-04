@@ -57,7 +57,7 @@ $$\left[\boldsymbol{\omega}^r_{wr}\right]_\times = -\mathbf{\dot{R}}^r_w\mathbf{
 
 Thus, the gyroscope experiences the angular rate:
 
-$$\boldsymbol{\omega}^w_{ws} = {\mathbf{R}^r_s}^T\boldsymbol{\omega}^r_{wr}$$
+$$\boldsymbol{\omega}^s_{ws} = {\mathbf{R}^r_s}^T\boldsymbol{\omega}^r_{wr}$$
 
 The motion transduces a signal in the gyroscope. The transduction typically results in a scaling and bias of the signal. The gyroscope output is thus:
 
