@@ -18,3 +18,4 @@ intelligence, 28(8):1335–1340, 2006](http://michel.thoby.free.fr/Blur_Panorama
 - [F. Devernay and O. Faugeras. Straight lines have to be
 straight. Machine vision and applications, 13(1):14–24,
 2001.](https://hal.inria.fr/inria-00267247/document)
+- [Zhang, Zhengyou. "A flexible new technique for camera calibration." IEEE Transactions on pattern analysis and machine intelligence 22.11 (2000): 1330-1334.](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/tr98-71.pdf)
