@@ -8,4 +8,7 @@
 - [J. Kannala and S. S. Brandt. A generic camera model and calibration method for conventional, wide-angle, and fish-eye
 lenses. IEEE transactions on pattern analysis and machine
 intelligence, 28(8):1335–1340, 2006](http://michel.thoby.free.fr/Blur_Panorama/Nikkor10-5mm_or_Sigma8mm/Patents_and_descriptive_documents/Kannala_Brandt_ICPR2004.pdf)
-
+- [Usenko, Vladyslav, Nikolaus Demmel, and Daniel Cremers. "The double sphere camera model." 2018 International Conference on 3D Vision (3DV). IEEE, 2018.](https://arxiv.org/pdf/1807.08957.pdf)
+- [F. Devernay and O. Faugeras. Straight lines have to be
+straight. Machine vision and applications, 13(1):14–24,
+2001.](https://hal.inria.fr/inria-00267247/document)
