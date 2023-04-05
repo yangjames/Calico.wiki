@@ -1,9 +1,11 @@
 # Continuous-time spline parameterization
 
-[Paul Furgale, T D Barfoot, G Sibley (2012). Continuous-Time Batch Estimation Using Temporal Basis Functions. In Proceedings of the IEEE International Conference on Robotics and Automation (ICRA), pp. 2088–2095, St. Paul, MN.](https://furgalep.github.io/bib/furgale_icra12.pdf)
+- [Paul Furgale, T D Barfoot, G Sibley (2012). Continuous-Time Batch Estimation Using Temporal Basis Functions. In Proceedings of the IEEE International Conference on Robotics and Automation (ICRA), pp. 2088–2095, St. Paul, MN.](https://furgalep.github.io/bib/furgale_icra12.pdf)
 
 # Camera Models
-[Brown, D.C. (1966) Decentering Distortion of Lenses. Photogrammetric Engineering, 32, 444-462](http://close-range.com/docs/Decentering_Distortion_of_Lenses_Brown_1966_may_444-462.pdf)
-
-[Conrady A (1919) Decentering lens system. Mon Not R Astron Soc 79:384–390](https://doi.org/10.1093%2Fmnras%2F79.5.384)
+- [Brown, D.C. (1966) Decentering Distortion of Lenses. Photogrammetric Engineering, 32, 444-462](http://close-range.com/docs/Decentering_Distortion_of_Lenses_Brown_1966_may_444-462.pdf)
+- [Conrady A (1919) Decentering lens system. Mon Not R Astron Soc 79:384–390](https://doi.org/10.1093%2Fmnras%2F79.5.384)
+- [J. Kannala and S. S. Brandt. A generic camera model and calibration method for conventional, wide-angle, and fish-eye
+lenses. IEEE transactions on pattern analysis and machine
+intelligence, 28(8):1335–1340, 2006](http://michel.thoby.free.fr/Blur_Panorama/Nikkor10-5mm_or_Sigma8mm/Patents_and_descriptive_documents/Kannala_Brandt_ICPR2004.pdf)
 
