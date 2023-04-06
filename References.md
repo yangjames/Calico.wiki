@@ -3,7 +3,7 @@ Below is the complete set of literature implemented in this repository.
 
 ## Spline Fitting
 - [Qin, Kaihuai. "General matrix representations for B-splines." Proceedings Pacific Graphics' 98. Sixth Pacific Conference on Computer Graphics and Applications (Cat. No. 98EX208). IEEE, 1998.](https://xiaoxingchen.github.io/2020/03/02/bspline_in_so3/general_matrix_representation_for_bsplines.pdf)
-
+- [Eberly, David. "Least-Squares Fitting of Data with B-Spline Curves."](https://www.geometrictools.com/Documentation/BSplineCurveLeastSquaresFit.pdf)
 ## Continuous-Time Spline Parameterization
 
 - [Paul Furgale, T D Barfoot, G Sibley (2012). Continuous-Time Batch Estimation Using Temporal Basis Functions. In Proceedings of the IEEE International Conference on Robotics and Automation (ICRA), pp. 2088–2095, St. Paul, MN.](https://furgalep.github.io/bib/furgale_icra12.pdf)
