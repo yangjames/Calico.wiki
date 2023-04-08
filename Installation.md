@@ -5,7 +5,7 @@
 sudo apt install -y build-essential libatlas-base-dev libgoogle-glog-dev \
     libgflags-dev libeigen3-dev libgtest-dev libgmock-dev libabsl-dev \
     python3-dev python3-pytest bind11-dev libceres-dev libyaml-cpp-dev \
-    libopencv-dev python3-opencv
+    libopencv-dev python3-opencv cmake
 ```
 ## Ubuntu 20.04
 Ubuntu 20.04 does not have debian packages for Ceres Solver or Abseil, so these libraries will have to be built and installed separately. **Note: Abseil MUST be built with at least c++17 or higher.**
