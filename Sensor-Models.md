@@ -78,7 +78,7 @@ r^2 = \mathbf{p}_m^T\mathbf{p}_m
 
 [Original paper (Conrady)](https://doi.org/10.1093%2Fmnras%2F79.5.384)
 
-[Link to API](https://yangjames.github.io/Calico/doc/html/classcalico_1_1sensors_1_1OpenCv5Model.html)
+[Link to API](https://yangjames.github.io/Calico/doc/html/classcalico_1_1sensors_1_1OpenCv8Model.html)
 
 ```math
 \boldsymbol{\beta} = \left[\begin{matrix}f&,&c_x&,&c_y&,&k_1&,&k_2&,&p_1&,&p_2&,&k_3&,&k_4&,&k_5&,&k_6\end{matrix}\right]
