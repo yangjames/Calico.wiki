@@ -10,7 +10,7 @@
 - [ ] Unified camera model
 - [ ] Extended unified camera model
 - [x] FOV camera model
-- [ ] OpenCv 8-parameter rad-tan distortion camera model
+- [x] OpenCv 8-parameter rad-tan distortion camera model
 - [ ] Covariance estimation
 ## Gyroscope
 - [x] Vector-Nav intrinsics model
