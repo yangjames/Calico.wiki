@@ -1,6 +1,7 @@
 # Quick links
 - [Camera](https://github.com/yangjames/Calico/wiki/Sensor-Models#camera)
     - [5-parameter OpenCV](https://github.com/yangjames/Calico/wiki/Sensor-Models#5-parameter-opencv-model)
+    - [8-parameter OpenCV](https://github.com/yangjames/Calico/wiki/Sensor-Models#8-parameter-opencv-model)
     - [Kannala-Brandt](https://github.com/yangjames/Calico/wiki/Sensor-Models#kannala-brandt-model)
     - [Double-Sphere](https://github.com/yangjames/Calico/wiki/Sensor-Models#double-sphere-model)
     - [Field of View](https://github.com/yangjames/Calico/wiki/Sensor-Models#field-of-view-model)
@@ -63,6 +64,43 @@ $p_1, p_2$ = Tangential distortion parameters
 ```
 ```math
 s = 1 + k_1r^2 + k_2r^4 + k_3r^6
+```
+```math
+r^2 = \mathbf{p}_m^T\mathbf{p}_m
+```
+```math
+\mathbf{p}_m = \left[\begin{array}{c}t_x / t_z\\ t_y / t_z\end{array}\right]
+```
+
+## 8-parameter OpenCv Model
+
+[Original paper (Brown)](http://close-range.com/docs/Decentering_Distortion_of_Lenses_Brown_1966_may_444-462.pdf)
+
+[Original paper (Conrady)](https://doi.org/10.1093%2Fmnras%2F79.5.384)
+
+[Link to API](https://yangjames.github.io/Calico/doc/html/classcalico_1_1sensors_1_1OpenCv5Model.html)
+
+```math
+\boldsymbol{\beta} = \left[\begin{matrix}f&,&c_x&,&c_y&,&k_1&,&k_2&,&p_1&,&p_2&,&k_3&,&k_4&,&k_5&,&k_6\end{matrix}\right]
+```
+$f$ = focal length
+
+$c_x, c_y$ = image center
+
+$k_1, ..., k_6$ = Radial distortion parameters
+
+$p_1, p_2$ = Tangential distortion parameters
+
+
+
+```math
+\mathbf{P}\left(\mathbf{t}^s_{sx_i}, \boldsymbol{\beta}\right) = \left[\begin{matrix}f & 0 \\ 0 & f \end{matrix}\right]\mathbf{p}_d + \left[\begin{array}{c}c_x\\c_y\end{array}\right]
+```
+```math
+\mathbf{p}_d = s\mathbf{p}_m + \left(2\mathbf{p}_m\mathbf{p}_m^T + r^2\mathbf{I}\right)\left[\begin{array}{c}p_2\\p_1\end{array}\right]
+```
+```math
+s = \frac{1 + k_1r^2 + k_2r^4 + k_3r^6}{1 + k_4r^2 + k_5r^4 + k_6r^6}
 ```
 ```math
 r^2 = \mathbf{p}_m^T\mathbf{p}_m
