@@ -98,6 +98,18 @@ summary = optimizer.Optimize(options)
 ```
 </details>
 
+# Citing This Repo
+If you use this repository for research, please add the following citation:
+```
+@Misc{Yang2023Calico,
+  author =       {James Yang},
+  title =        {Calico - A visual-inertial calibration library designed for rapid problem construction and debugging.},
+  howpublished = {Github},
+  year =         {2023},
+  url =          {https://github.com/yangjames/Calico}
+}
+```
+
 # Misc
 
 Keep up to date with [upcoming features and projects](https://github.com/yangjames/Calico/wiki/Upcoming-Features--and-Works-in-Progress).
