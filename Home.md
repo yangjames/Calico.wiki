@@ -98,7 +98,7 @@ summary = optimizer.Optimize(options)
 ```
 </details>
 
-# Citing This Repo
+# Citing Calico
 If you use this repository for research, please add the following citation:
 ```
 @Misc{Yang2023Calico,
