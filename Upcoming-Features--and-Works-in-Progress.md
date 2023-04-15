@@ -7,7 +7,7 @@
 - [ ] Accelerometer class
 ## Camera
 - [x] Double-Sphere camera model
-- [ ] Unified camera model
+- [x] Unified camera model
 - [ ] Extended unified camera model
 - [x] FOV camera model
 - [x] OpenCv 8-parameter rad-tan distortion camera model
