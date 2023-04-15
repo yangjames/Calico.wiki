@@ -23,8 +23,6 @@ At its core, Calico is a camera-centric library with support for many common cam
 - Kannala-Brandt model
 - Double Sphere model
 - Field of View model
-
-with plans to support 
 - Unified camera model
 - Extended unified camera model
 
