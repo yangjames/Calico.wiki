@@ -19,3 +19,5 @@ intelligence, 28(8):1335–1340, 2006](http://michel.thoby.free.fr/Blur_Panorama
 straight. Machine vision and applications, 13(1):14–24,
 2001.](https://hal.inria.fr/inria-00267247/document)
 - [Zhang, Zhengyou. "A flexible new technique for camera calibration." IEEE Transactions on pattern analysis and machine intelligence 22.11 (2000): 1330-1334.](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/tr98-71.pdf)
+- [Mei, C., and P. Rives. “Single View Point Omnidirectional Camera Calibration from Planar Grids.” IEEE International Conference on Robotics and Automation, 2007.](https://www.robots.ox.ac.uk/~cmei/articles/single_viewpoint_calib_mei_07.pdf)
+- [Khomutenko, Bogdan, et al. “An Enhanced Unified Camera Model.” IEEE Robotics and Automation Letters, vol. 1, 2016, pp. 137–44.](https://hal.science/hal-01722264/document)
