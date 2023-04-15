@@ -8,7 +8,7 @@
 ## Camera
 - [x] Double-Sphere camera model
 - [x] Unified camera model
-- [ ] Extended unified camera model
+- [x] Extended unified camera model
 - [x] FOV camera model
 - [x] OpenCv 8-parameter rad-tan distortion camera model
 - [ ] Covariance estimation
