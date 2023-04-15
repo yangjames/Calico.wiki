@@ -4,7 +4,8 @@
     - [8-parameter OpenCV](https://github.com/yangjames/Calico/wiki/Sensor-Models#8-parameter-opencv-model)
     - [Kannala-Brandt](https://github.com/yangjames/Calico/wiki/Sensor-Models#kannala-brandt-model)
     - [Double-Sphere](https://github.com/yangjames/Calico/wiki/Sensor-Models#double-sphere-model)
-    - [Field of View](https://github.com/yangjames/Calico/wiki/Sensor-Models#field-of-view-model)
+    - [Field of View](https://github.com/yangjames/Calico/wiki/Sensor-Models#unified-camera-model)
+    - [Unified Camera](https://github.com/yangjames/Calico/wiki/Sensor-Models#field-of-view-model)
 - [Gyroscope](https://github.com/yangjames/Calico/wiki/Sensor-Models#gyroscope)
     - [Isotropic scale](https://github.com/yangjames/Calico/wiki/Sensor-Models#isotropic-scale)
     - [Isotropic scale and bias](https://github.com/yangjames/Calico/wiki/Sensor-Models#isotropic-scale-and-bias)
@@ -205,6 +206,38 @@ r_u = {\mathbf{p}_m}^T\mathbf{p}_m
 ```
 ```math
 \mathbf{p}_m = \left[\begin{matrix}t_x/t_z\\t_y/t_z\end{matrix}\right]
+```
+
+## Unified Camera Model
+
+[Original paper](https://www.robots.ox.ac.uk/~cmei/articles/single_viewpoint_calib_mei_07.pdf)
+
+[Link to API](https://yangjames.github.io/Calico/doc/html/classcalico_1_1sensors_1_1UnifiedCameraModel.html)
+
+```math
+\boldsymbol{\beta} = \left[\begin{matrix}f&,&c_x&,&c_y&,&\alpha\end{matrix}\right]
+```
+$f$ = focal length
+
+$c_x, c_y$ = image center
+
+$\alpha$ = distortion parameter
+
+```math
+\mathbf{P}\left(\mathbf{t}^s_{sx_i}, \boldsymbol{\beta}\right) = \left[\begin{matrix}f&0\\0&f\end{matrix}\right]\mathbf{p}_d +
+  \left[\begin{matrix}c_x\\c_y\end{matrix}\right]
+```
+```math
+\mathbf{p}_d = s\mathbf{p}_m
+```
+```math
+s = \frac{1}{\alpha d + (1-\alpha)z}, d = \sqrt{{\mathbf{t}^s_{sx_i}}^T\mathbf{t}^s_{sx_i}}
+```
+```math
+
+```
+```math
+\mathbf{p}_m = \left[\begin{matrix}t_x\\t_y\end{matrix}\right]
 ```
 # Gyroscope
 
