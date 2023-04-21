@@ -96,4 +96,4 @@ where $\mathbf{F}$ is some transduction model. See [Sensor Models](https://githu
 
 ## Sensor Rig Trajectory
 
-<TODO>
+TODO
