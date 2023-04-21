@@ -93,3 +93,7 @@ The motion transduces a signal in the accelerometer. The transduction typically 
 $$\mathbf{f} = \mathbf{F}\left(\mathbf{p}^s_{ws}\right)$$
 
 where $\mathbf{F}$ is some transduction model. See [Sensor Models](https://github.com/yangjames/Calico/wiki/Sensor-Models) for more information on the types of accelerometer models available.
+
+## Sensor Rig Trajectory
+
+<TODO>
