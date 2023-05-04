@@ -1,10 +1,4 @@
 # Features
-## Protobuf support for configuration files
-- [ ] Trajectory class
-- [ ] WorldModel class
-- [ ] Camera class
-- [ ] Gyroscope class
-- [ ] Accelerometer class
 ## Camera
 - [x] Double-Sphere camera model
 - [x] Unified camera model
