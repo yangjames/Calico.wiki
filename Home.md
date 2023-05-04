@@ -116,6 +116,5 @@ Found a bug? Please help by creating an issue!
 
 Want to contribute? Feel free to put in a pull request, or send an email to calico.github@gmail.com.
 
-# Business Inquiries
-
-If you are a business in need of calibration services or software integration, please contact calico.github+businessinquiries@gmail.com.
+# Acknowledgements
+I'd like to thank Dr. Gus Lott for 1) teaching me about least-squares optimization and the $SO(3)$ manifold, 2) for inspiring the original interface idea.
