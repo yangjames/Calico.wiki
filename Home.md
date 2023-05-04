@@ -117,4 +117,4 @@ Found a bug? Please help by creating an issue!
 Want to contribute? Feel free to put in a pull request, or send an email to calico.github@gmail.com.
 
 # Acknowledgements
-I'd like to thank Dr. Gus Lott for 1) teaching me about least-squares optimization and the $SO(3)$ manifold, 2) for inspiring the original interface idea.
+I'd like to thank Dr. Gus Lott for teaching me the nuances of least-squares optimization, bundle adjustment, and the $SO(3)$ manifold during my time at Amazon. He also inspired the interface design.
