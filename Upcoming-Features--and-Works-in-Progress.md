@@ -16,7 +16,8 @@
 - [ ] Covariance estimation
 
 # Demos
-- [ ] IMU-camera calibration
+- [x] IMU-camera calibration
+- [ ] IMU-camera calibration with bias estimation as a random walk process (AR1 and Weiner)
 - [ ] Multi-camera multi-fiducial calibration
 - [ ] Structure from motion
 
