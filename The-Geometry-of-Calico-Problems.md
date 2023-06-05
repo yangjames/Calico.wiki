@@ -44,7 +44,7 @@ The location of the i'th point on a rigidbody relative to the camera resolved in
 
 The camera projection model is thus
 
-$$\mathbf{p}_i = \mathbf{P}\left(\mathbf{t}^s_{sx_i}\right)$$
+$$\mathbf{p}_i = \mathbf{P}\left(\mathbf{t}^s\_{sx_i}\right)$$
 
 where $\mathbf{P}$ is some arbitrary projection function. See [Sensor Models](https://github.com/yangjames/Calico/wiki/Sensor-Models) for more information on the types of projection functions available.
 
