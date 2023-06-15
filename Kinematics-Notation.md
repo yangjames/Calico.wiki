@@ -39,6 +39,15 @@ Vectors have a superscript and two subscripts. The superscript defines the frame
 Negating a vector switches the directionality of the vector, and thus swaps the subscripts.
 $$-\mathbf{v}^w_{wr}=\mathbf{v}^w_{rw}$$
 
+In code, we denote a vector's variable name as its respective form followed by an underscore, full superscript frame name, a second underscore, the full vector origin frame name, a third underscore, and full end-point frame name. Example:
+* $\mathbf{t}^w\_{rs}$ = `t_world_sensorrig_sensor`
+* $\mathbf{v}^s\_{br}$ = `v_sensor_rigidbody_sensorrig`
+
+If the origin frame name is the same as the name of the resolved frame, we concatenate the two together:
+
+* $\mathbf{t}^w\_{wb}$ = `t_world_rigidbody`
+* $\mathbf{v}^b\_{br}$ = `v_rigidbody_sensorrig`
+
 ## Vector composition
 Vectors can be rotated into different frames. Vectors can only be added together when the preceding vector's SECOND superscript matches the subsequent vector's FIRST subscript.
 
