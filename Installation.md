@@ -42,7 +42,7 @@ cd ~/Calico
 cmake -S . -B build
 cmake --build build
 ctest --test-dir build
-sudo cmake --install-dir build
+sudo cmake --install build
 ```
 By default, this will install the following:
 - header files under `/usr/local/include/calico`
