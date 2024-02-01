@@ -35,6 +35,15 @@ sudo cmake --install build
 
 # Install Calico
 
+## Using pip
+```
+cd ~
+git clone https://github.com/yangjames/Calico.git
+cd ~/Calico
+pip install .
+```
+
+## Using CMake
 ```
 cd ~
 git clone https://github.com/yangjames/Calico.git
