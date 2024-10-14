@@ -58,3 +58,10 @@ By default, this will install the following:
 - c++ library files under `/usr/local/lib/calico`
 - CMake import rules under `/usr/local/lib/cmake/calico`
 - Python bindings/utils library under `/usr/lib/pythonX/dist-packages/calico/`
+
+To run the tests:
+
+```
+pip install pybind11 opencv-python scipy pyyaml
+ctest --test-dir build
+```
